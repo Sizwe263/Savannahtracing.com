@@ -38,3 +38,28 @@ body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
   .btn,.sv-button{min-height:50px;font-size:14px}.sv-modal,.modal{width:calc(100vw - 16px);max-height:calc(100dvh - 16px);border-radius:18px}
   .sv-toast-stack{top:78px;right:16px;left:16px;width:auto}.sv-legal{padding-block:38px}
 }
+
+/* ── Light theme (Stan, 2 Jan 2027: "the website is too dark") ──────────────────────────────
+   Every page had a near-black navy (#071b2d) hero band; some had a black footer, and the home
+   page's price example and sign-up window header were navy too. These rules turn them into warm
+   light sand with navy text and gold accents, site-wide, without touching any page's content.
+   "html body" outranks each page's own inline style; !important only where a page sets an
+   inline style attribute. Navy stays for text and buttons, where contrast is needed. */
+html body .hero{background:linear-gradient(180deg,#fbf8f1 0%,#f3ecdc 100%);color:#14212c;border-bottom:1px solid #e8dfca}
+html body .hero h1{color:#071b2d}
+html body .hero p,html body .hero>p:last-child{color:#3e4c57}
+html body .eyebrow,html body .hero>p:first-child{color:#8b6a18}
+html body .hero .btn-ghost{background:#fff;color:#071b2d;border:1px solid #d9d2c0}
+html body .hero .btn-ghost:hover{border-color:#071b2d}
+html body .hero-card{border:1px solid #ece4d2;box-shadow:0 18px 50px rgba(7,27,45,.10)}
+html body .fee-box{background:#fff;color:#14212c;border:1px solid #e6dcc4;box-shadow:0 8px 28px rgba(7,27,45,.06)}
+html body .fee-box h3{color:#071b2d}
+html body .example{background:#f7f5ef;border:1px solid #ece4d2;color:#14212c}
+html body .example .row[style]{border-top-color:#e2d8c2!important}
+html body .modal-backdrop{background:rgba(7,27,45,.45)}
+html body .modal-head{background:#f7f5ef;color:#071b2d;border-bottom:1px solid #e6dcc4}
+html body .modal-head h2{color:#071b2d}
+html body .close{color:#071b2d}
+html body footer{background:#f7f5ef;color:#4a5761;border-top:1px solid #e6dcc4}
+html body footer a{color:#0d2d49}
+html body footer a:hover{color:#071b2d}
