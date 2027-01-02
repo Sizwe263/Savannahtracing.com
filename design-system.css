@@ -38,3 +38,9 @@ body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
   .btn,.sv-button{min-height:50px;font-size:14px}.sv-modal,.modal{width:calc(100vw - 16px);max-height:calc(100dvh - 16px);border-radius:18px}
   .sv-toast-stack{top:78px;right:16px;left:16px;width:auto}.sv-legal{padding-block:38px}
 }
+
+/* Logo size (2 Jan 2027): trimmed logo, sized by height so it reads clearly */
+img[src*="savannah-logo-transparent"]{display:block;width:auto!important;max-width:none!important;height:58px!important;object-fit:contain;object-position:left center}
+footer img[src*="savannah-logo-transparent"]{height:64px!important}
+@media(max-width:850px){img[src*="savannah-logo-transparent"]{height:52px!important}}
+@media(max-width:520px){img[src*="savannah-logo-transparent"]{height:48px!important}footer img[src*="savannah-logo-transparent"]{height:56px!important}}
