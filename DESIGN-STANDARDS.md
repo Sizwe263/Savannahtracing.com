@@ -67,7 +67,6 @@ Four canonical notification types:
 
 ## Commercial product naming
 - Savannah Institutional
-- Savannah BenefitWatch
 - Savannah Recovery Services
 
 ## Customer lifecycle language

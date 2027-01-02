@@ -24,8 +24,15 @@
 
 [[redirects]]
   from = "/benefitwatch"
-  to = "/benefitwatch.html"
-  status = 200
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/benefitwatch.html"
+  to = "/"
+  status = 301
+  force = true
 
 [[redirects]]
   from = "/unclaimed-benefits-namibia"
